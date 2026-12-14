@@ -1,6 +1,6 @@
 # Manisha: Software Testing Portfolio
 
-I have a master's in software testing and I'm building hands-on experience.
+I have an M.Tech in Computer Science and Engineering and I'm building hands-on experience in software testing.
 
 ## Projects
 - [TodoMVC test cases and results](todomvc-tests)
